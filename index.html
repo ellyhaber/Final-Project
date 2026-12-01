@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bell Coffee Roasters | Marketing Project</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f4ed;
+      color: #3e3028;
+      line-height: 1.7;
+    }
+
+    header {
+      background-color: #49362c;
+      color: #fffaf2;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fffaf2;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #d8b995;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 85px 20px;
+      background: linear-gradient(rgba(54, 38, 28, 0.65),
+                  rgba(54, 38, 28, 0.65)),
+                  url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85");
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    section {
+      padding: 65px 9%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #49362c;
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 35px;
+      color: #76665a;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .team-card {
+      background-color: #fffdf9;
+      padding: 25px 18px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(67, 48, 35, 0.08);
+    }
+
+    .team-photo {
+      width: 145px;
+      height: 145px;
+      border-radius: 50%;
+      object-fit: cover;
+      background-color: #e9dfd2;
+      margin-bottom: 15px;
+      border: 4px solid #e9dfd2;
+    }
+
+    .photo-placeholder {
+      width: 145px;
+      height: 145px;
+      border-radius: 50%;
+      background-color: #e9dfd2;
+      color: #806b59;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 15px;
+      font-size: 13px;
+      padding: 10px;
+    }
+
+    .team-card h3 {
+      font-family: Georgia, serif;
+      font-size: 19px;
+      margin-bottom: 5px;
+    }
+
+    .team-card p {
+      color: #806b59;
+      font-size: 14px;
+    }
+
+    .summary-section {
+      background-color: #eee5d9;
+    }
+
+    .summary-box {
+      max-width: 950px;
+      margin: auto;
+      background-color: #fffdf9;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(67, 48, 35, 0.07);
+    }
+
+    .summary-box p {
+      margin-bottom: 18px;
+      font-size: 16px;
+    }
+
+    .summary-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      background-color: #49362c;
+      color: #fffaf2;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      section {
+        padding: 45px 6%;
+      }
+
+      .summary-box {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <div class="logo">Morning Bell ☕</div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="audit.html">Website Audit</a>
+      <a href="ads.html">Display Ads</a>
+      <a href="landing.html">Campaign Landing Page</a>
+      <a href="email.html">Email Marketing</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Morning Bell Coffee Roasters</h1>
+    <p>
+      Fresh Roasted. Made for Your Morning.
+      <br>
+      A semester-long digital marketing project focused on
+      strengthening the brand's online presence and customer experience.
+    </p>
+  </div>
+
+  <!-- TEAM INTRODUCTION -->
+  <section>
+    <h2 class="section-title">Meet Our Team</h2>
+    <p class="section-intro">
+      Meet the team behind our digital marketing strategy and campaign
+      development for Morning Bell Coffee Roasters.
+    </p>
+
+    <div class="team-grid">
+
+      <!-- TEAM MEMBER 1 -->
+      <div class="team-card">
+        <!-- Replace this placeholder with Elly's professional photo -->
+        <div class="photo-placeholder">Add Elly's Photo</div>
+        <h3>Elly Haber</h3>
+        <p>Marketing Strategy & Campaign Development</p>
+      </div>
+
+      <!-- TEAM MEMBER 2 -->
+      <div class="team-card">
+        <!-- Replace this placeholder with Jade's professional photo -->
+        <div class="photo-placeholder">Add Jade's Photo</div>
+        <h3>Jade Mueller</h3>
+        <p>Marketing Strategy & Campaign Development</p>
+      </div>
+
+      <!-- TEAM MEMBER 3 -->
+      <div class="team-card">
+        <div class="photo-placeholder">Add Photo</div>
+        <h3>Team Member 3</h3>
+        <p>Add Role / Responsibilities</p>
+      </div>
+
+      <!-- TEAM MEMBER 4 -->
+      <div class="team-card">
+        <div class="photo-placeholder">Add Photo</div>
+        <h3>Team Member 4</h3>
+        <p>Add Role / Responsibilities</p>
+      </div>
+
+      <!-- TEAM MEMBER 5 -->
+      <div class="team-card">
+        <div class="photo-placeholder">Add Photo</div>
+        <h3>Team Member 5</h3>
+        <p>Add Role / Responsibilities</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXECUTIVE SUMMARY -->
+  <section class="summary-section">
+    <h2 class="section-title">Executive Summary</h2>
+    <p class="section-intro">
+      An overview of our semester-long marketing project,
+      findings, strategies, and recommendations.
+    </p>
+
+    <div class="summary-box">
+
+      <p>
+        Our semester-long project focused on Morning Bell Coffee Roasters,
+        a specialty coffee roaster located in downtown Ames, Iowa. The
+        business offers freshly roasted coffee, handcrafted drinks, and
+        online ordering. Our goal was to evaluate its digital presence and
+        develop marketing strategies that could improve its visibility,
+        customer experience, and ability to attract new customers.
+      </p>
+
+      <p>
+        Through our website audit, we identified opportunities to improve
+        the website's user experience, navigation, and communication of the
+        brand's value. While visitors can find coffee products and navigate
+        toward online ordering, some information could be easier to locate.
+        For example, the menu is not immediately visible in the main
+        navigation, and the Events page could provide clearer information
+        and next steps for visitors. The homepage could also communicate
+        what makes Morning Bell unique, including its local presence and
+        worker-owned business model, more clearly. Our audit also evaluated
+        the website's technical performance and on-site SEO to identify
+        opportunities for improvement.
+      </p>
+
+      <p>
+        To support the business's marketing efforts, we developed a digital
+        advertising campaign titled "Fresh Roasted. Made for Your Morning."
+        The campaign uses display advertisements in multiple sizes to
+        build brand awareness and encourage customers to discover Morning
+        Bell's coffee. We also developed a matching campaign landing page
+        designed to maintain consistency with the advertisements and guide
+        visitors toward taking action. Our email marketing campaign
+        provides another opportunity to connect with potential customers
+        and encourage them to explore the brand and its offerings.
+      </p>
+
+      <p>
+        Overall, our recommendations focus on making the website easier to
+        navigate, communicating Morning Bell's unique value more
+        effectively, strengthening its search visibility, and creating
+        consistent digital marketing experiences. By combining website
+        improvements with coordinated advertising, landing page, and email
+        strategies, Morning Bell can build stronger brand awareness, reach
+        new customers, and encourage more people to visit or order from
+        the business.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Morning Bell Coffee Roasters | Digital Marketing Final Project</p>
+    <p>Fresh Roasted. Made for Your Morning.</p>
+  </footer>
+
+</body>
+</html>
