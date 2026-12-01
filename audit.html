@@ -1,0 +1,836 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Audit | Morning Bell Coffee Roasters</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f4ed;
+      color: #3e3028;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #49362c;
+      color: #fffaf2;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fffaf2;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #d8b995;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(54,38,28,.72),
+                  rgba(54,38,28,.72)),
+                  url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 75px 20px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: 44px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 17px;
+    }
+
+    .audit-nav {
+      background: #eee5d9;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .audit-nav a {
+      display: inline-block;
+      color: #604632;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 7px 12px;
+    }
+
+    .audit-nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 60px 9%;
+      scroll-margin-top: 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: 32px;
+      color: #49362c;
+      margin-bottom: 12px;
+    }
+
+    .section-intro {
+      max-width: 780px;
+      text-align: center;
+      margin: 0 auto 35px;
+      color: #76665a;
+    }
+
+    .audit-card {
+      background: #fffdf9;
+      padding: 28px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 14px rgba(67,48,35,.07);
+    }
+
+    .audit-card h3 {
+      font-family: Georgia, serif;
+      font-size: 21px;
+      color: #604632;
+      margin-bottom: 12px;
+    }
+
+    .audit-card ul {
+      padding-left: 22px;
+    }
+
+    .audit-card li {
+      margin-bottom: 9px;
+    }
+
+    .recommendation {
+      background: #eee5d9;
+      border-left: 5px solid #9a7454;
+      padding: 20px 24px;
+      border-radius: 6px;
+      margin-top: 20px;
+    }
+
+    .recommendation h3 {
+      color: #604632;
+      margin-bottom: 8px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 18px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fffdf9;
+      min-width: 550px;
+    }
+
+    th, td {
+      padding: 13px;
+      text-align: left;
+      border-bottom: 1px solid #e6ddd1;
+    }
+
+    th {
+      background: #604632;
+      color: white;
+    }
+
+    .performance-section {
+      background: #eee5d9;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin: 25px 0;
+    }
+
+    .metric {
+      background: #fffdf9;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    .metric strong {
+      display: block;
+      font-family: Georgia, serif;
+      font-size: 28px;
+      color: #604632;
+    }
+
+    .metric span {
+      color: #76665a;
+      font-size: 14px;
+    }
+
+    .conclusion {
+      background: #49362c;
+      color: #fffaf2;
+      padding: 40px;
+      border-radius: 12px;
+      max-width: 950px;
+      margin: 35px auto 0;
+    }
+
+    .conclusion h3 {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      background: #49362c;
+      color: #fffaf2;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      section {
+        padding: 45px 6%;
+      }
+
+      .audit-card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- MAIN NAVIGATION -->
+  <header>
+    <div class="logo">Morning Bell ☕</div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="audit.html">Website Audit</a>
+      <a href="ads.html">Display Ads</a>
+      <a href="landing.html">Campaign Landing Page</a>
+      <a href="email.html">Email Marketing</a>
+    </nav>
+  </header>
+
+  <!-- PAGE INTRODUCTION -->
+  <div class="hero">
+    <h1>Website Audit</h1>
+    <p>
+      Evaluating Morning Bell Coffee Roasters' digital presence
+      to identify opportunities to improve its website,
+      customer experience, search visibility, and performance.
+    </p>
+  </div>
+
+  <!-- SECTION NAVIGATION -->
+  <div class="audit-nav">
+    <a href="#ui">UI Audit</a>
+    <a href="#ux">UX Audit</a>
+    <a href="#seo">SEO Audit</a>
+    <a href="#performance">Technical & Performance</a>
+  </div>
+
+  <!-- AUDIT SCOPE -->
+  <section>
+    <h2 class="section-title">Audit Overview</h2>
+    <p class="section-intro">
+      Our group evaluated four areas of Morning Bell Coffee Roasters'
+      website to understand how effectively it represents the business
+      and supports customers.
+    </p>
+
+    <div class="audit-card">
+      <h3>Business & Audit Scope</h3>
+      <p>
+        Morning Bell Coffee Roasters is a worker-owned coffee roastery
+        and café located in downtown Ames, Iowa. The business offers
+        freshly roasted coffee, handmade drinks, teas, and products
+        from other local businesses.
+      </p>
+      <br>
+      <p><strong>Website audited:</strong>
+        <a href="https://morningbellcoffeeroasters.square.site/" target="_blank">
+          Morning Bell Coffee Roasters
+        </a>
+      </p>
+      <br>
+      <p><strong>Four pages evaluated:</strong></p>
+      <ul>
+        <li>Homepage</li>
+        <li>Ship Me Coffee</li>
+        <li>Individual Coffee Product Page</li>
+        <li>Events Page</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- UI AUDIT -->
+  <section id="ui">
+    <h2 class="section-title">01. UI Audit</h2>
+    <p class="section-intro">
+      The UI audit examined the website's visual design,
+      branding, typography, buttons, imagery, and consistency
+      across the four pages.
+    </p>
+
+    <div class="audit-card">
+      <h3>Color Scheme & Brand Alignment</h3>
+      <ul>
+        <li>The homepage and product pages primarily use white,
+        black, and gray instead of warmer coffee-inspired colors.</li>
+        <li>The Ship Me Coffee product grid lacks brand-color accents
+        that could make product cards feel more connected to the business.</li>
+        <li>The Events page uses plain backgrounds and gray borders,
+        making it feel less like an inviting community space.</li>
+      </ul>
+    </div>
+
+    <div class="audit-card">
+      <h3>Typography & Visual Hierarchy</h3>
+      <ul>
+        <li>Some homepage and category headings do not stand out
+        enough from the regular body text.</li>
+        <li>Product descriptions contain dense paragraphs that could
+        be easier to scan.</li>
+        <li>Event titles, dates, and locations have similar visual
+        emphasis, making information harder to distinguish.</li>
+      </ul>
+    </div>
+
+    <div class="audit-card">
+      <h3>Buttons, Imagery & Layout</h3>
+      <ul>
+        <li>Homepage buttons such as "Order Online" and "Shop Now"
+        blend into darker background elements.</li>
+        <li>Product cards could benefit from more immediate
+        "Add to Cart" or "Quick View" options.</li>
+        <li>The individual coffee product page has a clear,
+        prominent "Add to Cart" button.</li>
+        <li>Product photos are generally clear, but backgrounds
+        and lighting vary between products.</li>
+        <li>The Events page could use more custom event graphics
+        and better spacing between listings.</li>
+      </ul>
+    </div>
+
+    <div class="recommendation">
+      <h3>Our UI Recommendations</h3>
+      <ul>
+        <li>Use warm browns, soft creams, and other coffee-inspired
+        accents to strengthen brand identity.</li>
+        <li>Create stronger heading styles and clearer visual
+        hierarchy across pages.</li>
+        <li>Make primary calls to action more noticeable.</li>
+        <li>Use consistent product photography and more engaging
+        event visuals.</li>
+        <li>Improve spacing in crowded product grids and make
+        event information feel more complete.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- UX AUDIT -->
+  <section id="ux">
+    <h2 class="section-title">02. UX Audit</h2>
+    <p class="section-intro">
+      The UX audit evaluated how easily visitors can understand
+      the business, find products, navigate the website,
+      and take the next step.
+    </p>
+
+    <div class="audit-card">
+      <h3>The WWWWWW Test</h3>
+
+      <p><strong>What are you offering?</strong></p>
+      <p>
+        The website clearly identifies Morning Bell as a specialty
+        coffee roaster in downtown Ames. However, the homepage
+        could explain more immediately which services are available,
+        such as online shipping, local delivery, and in-store options.
+      </p>
+      <br>
+
+      <p><strong>Why should a visitor pick you?</strong></p>
+      <p>
+        The website identifies the business as a specialty coffee
+        roaster, but its worker-owned model and locally roasted coffee
+        could be highlighted more prominently to distinguish it
+        from competitors.
+      </p>
+      <br>
+
+      <p><strong>What do you want the visitor to do next?</strong></p>
+      <p>
+        Buttons such as "Shop Now," "Order Coffee," and
+        "Ship Me Coffee" guide visitors toward purchasing.
+        However, the main calls to action could stand out more,
+        and the Events page needs a clearer next step.
+      </p>
+    </div>
+
+    <div class="audit-card">
+      <h3>Visitor Task Testing</h3>
+      <p>
+        Group members tested three tasks to evaluate how easily
+        visitors could find coffee information, order coffee,
+        and locate event information.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Visitor Task</th>
+            <th>What We Found</th>
+          </tr>
+          <tr>
+            <td>Find Coffee Information</td>
+            <td>
+              Generally easy to complete. Some testers found the
+              menu quickly, while others had difficulty locating
+              it because it was not in the main navigation.
+            </td>
+          </tr>
+          <tr>
+            <td>Find Coffee to Order</td>
+            <td>
+              The Ship Me Coffee page and individual product
+              pages were straightforward to navigate. Prices
+              and ordering options were easy to understand
+              once visitors found the section.
+            </td>
+          </tr>
+          <tr>
+            <td>Find Event Information</td>
+            <td>
+              The Events page was easy to access, but the event
+              listings did not always explain how to participate
+              or where to find additional information.
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="audit-card">
+      <h3>Navigation, Sales Funnel & Credibility</h3>
+      <ul>
+        <li><strong>Navigation:</strong> The website is generally
+        easy to navigate, but the menu and certain shopping options
+        could be easier for first-time visitors to locate.</li>
+        <li><strong>Sales Funnel:</strong> Visitors can move from
+        the homepage to coffee products, add items to their cart,
+        and continue toward checkout.</li>
+        <li><strong>Credibility:</strong> Product descriptions,
+        prices, contact information, and the physical address
+        help establish trust. Customer reviews and clearer
+        shipping and return policies could strengthen it further.</li>
+      </ul>
+    </div>
+
+    <div class="recommendation">
+      <h3>Our UX Recommendations</h3>
+      <ul>
+        <li>Make the menu easier to find from the main navigation.</li>
+        <li>Highlight the worker-owned business model and local
+        roasting more prominently.</li>
+        <li>Add detailed event descriptions and clear
+        "Learn More" or "Register" instructions.</li>
+        <li>Make shopping and ordering calls to action more noticeable.</li>
+        <li>Provide clear shipping, return, and checkout information
+        and consider adding customer reviews.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SEO AUDIT -->
+  <section id="seo">
+    <h2 class="section-title">03. SEO Audit</h2>
+    <p class="section-intro">
+      Our on-site SEO audit examined keyword rankings, page content,
+      meta descriptions, canonical tags, and opportunities
+      to improve search visibility.
+    </p>
+
+    <div class="audit-card">
+      <h3>Keyword Research & Rankings</h3>
+      <p>
+        We researched 12 keywords and selected five target
+        keywords to evaluate how Morning Bell appears in Google
+        search results.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Target Keyword</th>
+            <th>Target Page</th>
+            <th>Google Ranking</th>
+          </tr>
+          <tr>
+            <td>Coffee Ames</td>
+            <td>Homepage</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Coffee Beans</td>
+            <td>Ship Me Coffee / Product Page</td>
+            <td>No Rank</td>
+          </tr>
+          <tr>
+            <td>Coffee Events Ames Iowa</td>
+            <td>Events Page</td>
+            <td>No Rank</td>
+          </tr>
+          <tr>
+            <td>Fresh Roasted Coffee Beans</td>
+            <td>Individual Coffee Product</td>
+            <td>No Rank</td>
+          </tr>
+          <tr>
+            <td>Latte Ames</td>
+            <td>Menu Page</td>
+            <td>No Rank</td>
+          </tr>
+        </table>
+      </div>
+
+      <p style="margin-top:16px;">
+        The homepage ranked fourth for "Coffee Ames," while
+        the other four target keywords did not rank in the
+        search results checked during our audit.
+      </p>
+    </div>
+
+    <div class="audit-card">
+      <h3>On-Page SEO Findings</h3>
+      <ul>
+        <li><strong>Homepage:</strong> The title and heading
+        partially target "Coffee Ames," but the keyword could
+        be used more effectively in the main content and image alt text.</li>
+        <li><strong>Ship Me Coffee:</strong> The page includes
+        relevant coffee terminology, but its headings and
+        main content could target "coffee beans" more directly.</li>
+        <li><strong>Individual Product:</strong> The URL and
+        image description include related wording, but the
+        title and main content do not clearly target
+        "fresh roasted coffee beans."</li>
+        <li><strong>Events:</strong> The URL and heading mention
+        events, but the page could include more location-specific
+        coffee event content.</li>
+      </ul>
+    </div>
+
+    <div class="audit-card">
+      <h3>Meta Descriptions & Page Quality</h3>
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Page</th>
+            <th>Meta Description</th>
+            <th>Status</th>
+          </tr>
+          <tr>
+            <td>Homepage</td>
+            <td>123 characters</td>
+            <td>Present</td>
+          </tr>
+          <tr>
+            <td>Ship Me Coffee</td>
+            <td>Missing</td>
+            <td>Missing</td>
+          </tr>
+          <tr>
+            <td>Individual Coffee Product</td>
+            <td>81 characters</td>
+            <td>Present</td>
+          </tr>
+          <tr>
+            <td>Events</td>
+            <td>Missing</td>
+            <td>Missing</td>
+          </tr>
+        </table>
+      </div>
+
+      <p style="margin-top:16px;">
+        None of the four audited pages had a canonical tag
+        in the page HTML. The Events page also had limited
+        content, with approximately 30 words. The individual
+        product page had approximately 103 words, Ship Me
+        Coffee had 62 words, and the homepage had 205 words.
+      </p>
+    </div>
+
+    <div class="audit-card">
+      <h3>Website Size</h3>
+      <div class="metric-grid">
+        <div class="metric">
+          <strong>17</strong>
+          <span>Google-indexed pages</span>
+        </div>
+        <div class="metric">
+          <strong>8</strong>
+          <span>Pages reachable through navigation</span>
+        </div>
+      </div>
+      <p>
+        Google had indexed 17 pages, compared with the
+        8 pages reachable through the main site navigation.
+        The additional indexed pages included product detail
+        and specific event pages generated by Square.
+      </p>
+    </div>
+
+    <div class="recommendation">
+      <h3>Our SEO Recommendations</h3>
+      <ul>
+        <li>Use page-specific target keywords naturally in titles,
+        headings, URLs, and main content.</li>
+        <li>Add unique meta descriptions to the Ship Me Coffee
+        and Events pages.</li>
+        <li>Write more descriptive content for product and event pages.</li>
+        <li>Add meaningful image alt text where it is missing.</li>
+        <li>Review canonical tags and add appropriate tags
+        where needed to identify preferred URLs.</li>
+        <li>Make important product and event pages easier
+        to reach through website navigation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TECHNICAL & PERFORMANCE -->
+  <section id="performance" class="performance-section">
+    <h2 class="section-title">04. Technical & Performance Audit</h2>
+    <p class="section-intro">
+      We used Google Lighthouse and Chrome DevTools to evaluate
+      website performance, accessibility, best practices,
+      SEO, and responsiveness on mobile and desktop.
+    </p>
+
+    <div class="audit-card">
+      <h3>Mobile Lighthouse Performance Scores</h3>
+      <p>
+        Mobile performance was a major weakness across all
+        four audited pages.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Page</th>
+            <th>Performance</th>
+            <th>Accessibility</th>
+            <th>Best Practices</th>
+            <th>SEO</th>
+          </tr>
+          <tr>
+            <td>Homepage</td>
+            <td>13</td>
+            <td>79</td>
+            <td>81</td>
+            <td>100</td>
+          </tr>
+          <tr>
+            <td>Ship Me Coffee</td>
+            <td>17</td>
+            <td>89</td>
+            <td>81</td>
+            <td>92</td>
+          </tr>
+          <tr>
+            <td>Events</td>
+            <td>22</td>
+            <td>89</td>
+            <td>81</td>
+            <td>92</td>
+          </tr>
+          <tr>
+            <td>Individual Product</td>
+            <td>33</td>
+            <td>83</td>
+            <td>58</td>
+            <td>100</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="audit-card">
+      <h3>Desktop Lighthouse Performance Scores</h3>
+
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Page</th>
+            <th>Performance</th>
+            <th>Accessibility</th>
+            <th>Best Practices</th>
+            <th>SEO</th>
+          </tr>
+          <tr>
+            <td>Homepage</td>
+            <td>32</td>
+            <td>81</td>
+            <td>58</td>
+            <td>100</td>
+          </tr>
+          <tr>
+            <td>Ship Me Coffee</td>
+            <td>41</td>
+            <td>90</td>
+            <td>58</td>
+            <td>92</td>
+          </tr>
+          <tr>
+            <td>Events</td>
+            <td>23</td>
+            <td>90</td>
+            <td>58</td>
+            <td>92</td>
+          </tr>
+          <tr>
+            <td>Individual Product</td>
+            <td>50</td>
+            <td>85</td>
+            <td>58</td>
+            <td>100</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="audit-card">
+      <h3>Key Performance Findings</h3>
+      <ul>
+        <li><strong>Slow loading:</strong> Mobile Largest Contentful
+        Paint (LCP) ranged from 18.0 to 18.7 seconds across
+        the four pages.</li>
+        <li><strong>High blocking time:</strong> Mobile Total Blocking
+        Time (TBT) ranged from 2,480 to 3,530 milliseconds.</li>
+        <li><strong>Layout shifts:</strong> Mobile Cumulative Layout
+        Shift (CLS) ranged from 0.111 to 0.797.</li>
+        <li><strong>Render-blocking requests:</strong> Lighthouse
+        identified an opportunity to defer or inline requests,
+        with estimated savings of approximately 1,030 milliseconds
+        on mobile.</li>
+        <li><strong>Font display:</strong> Using font-display:
+        swap or optional could help make text visible sooner.
+        The estimated savings were approximately 100 milliseconds
+        on mobile.</li>
+      </ul>
+    </div>
+
+    <div class="audit-card">
+      <h3>Interaction & Browser Testing</h3>
+      <ul>
+        <li><strong>Interaction to Next Paint (INP):</strong>
+        The measured INP was 48 milliseconds, rated Good.</li>
+        <li><strong>Interactions tested:</strong> Quantity,
+        return policy, and size selections.</li>
+        <li><strong>Network panel:</strong> Mobile emulation
+        testing showed that content remained within the screen
+        and interactive elements worked normally.</li>
+        <li><strong>Console:</strong> No errors appeared during
+        testing; only warnings were observed.</li>
+      </ul>
+    </div>
+
+    <div class="recommendation">
+      <h3>Our Technical Recommendations</h3>
+      <ul>
+        <li>Prioritize improving mobile loading performance.</li>
+        <li>Reduce render-blocking resources where possible.</li>
+        <li>Optimize font loading with appropriate font-display settings.</li>
+        <li>Investigate large layout shifts and long blocking tasks.</li>
+        <li>Continue testing mobile and desktop experiences
+        to identify performance improvements.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- OVERALL CONCLUSION -->
+  <section>
+    <div class="conclusion">
+      <h3>Overall Audit Takeaways</h3>
+      <p>
+        Our audit found that Morning Bell Coffee Roasters has
+        a relatively simple website with clear product information
+        and a straightforward online ordering process. However,
+        opportunities exist to strengthen its brand presentation,
+        improve navigation and event information, increase
+        search visibility, and address slow website performance.
+      </p>
+      <br>
+      <p>
+        Our highest priorities are improving mobile performance,
+        making important information and calls to action easier
+        to find, and creating stronger page-specific SEO content.
+        These improvements can help Morning Bell create a more
+        engaging website experience and better support its
+        digital marketing goals.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Morning Bell Coffee Roasters | Digital Marketing Final Project</p>
+    <p>Fresh Roasted. Made for Your Morning.</p>
+  </footer>
+
+</body>
+</html>
