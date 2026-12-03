@@ -173,7 +173,7 @@
       text-align: center;
     }
 
-    /* Preserve each original ad's proportions and dimensions */
+    /* Preserve each original ad's proportions */
     .ad-card img {
       display: block;
       width: auto;
@@ -230,7 +230,7 @@
     }
 
     .financial-heading p {
-      max-width: 650px;
+      max-width: 700px;
       margin: auto;
       color: #70594a;
     }
@@ -269,6 +269,66 @@
       font-size: 0.88rem;
       color: #70594a;
       margin-top: 12px;
+    }
+
+    .benchmark-box {
+      margin-top: 28px;
+      padding: 25px;
+      background: var(--cream-light);
+      border: 1px solid var(--border);
+    }
+
+    .benchmark-box h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.4rem;
+      margin-top: 0;
+    }
+
+    .benchmark-box p {
+      margin-bottom: 12px;
+    }
+
+    .benchmark-box ul {
+      padding-left: 22px;
+    }
+
+    .benchmark-box li {
+      margin-bottom: 8px;
+    }
+
+    .calculation-box {
+      margin-top: 25px;
+      padding: 25px;
+      background: var(--tan);
+      border: 2px solid var(--brown);
+    }
+
+    .calculation-box h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      margin-top: 0;
+      font-size: 1.4rem;
+    }
+
+    .calculation-box p {
+      margin-bottom: 10px;
+    }
+
+    .revenue-result {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.7rem;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .source-links {
+      font-size: 0.88rem;
+      margin-top: 18px;
+      color: #70594a;
+    }
+
+    .source-links a {
+      color: var(--brown-light);
+      font-weight: bold;
     }
 
     /* Closing section */
@@ -543,13 +603,12 @@
         <h2>Financial Estimates</h2>
 
         <p>
-          A projected look at the potential reach and cost of a
-          one-month digital advertising campaign.
+          A projected look at the potential reach, cost, conversions,
+          and revenue of a one-month digital advertising campaign.
         </p>
       </div>
 
       <div class="table-wrapper">
-
         <table>
           <thead>
             <tr>
@@ -590,19 +649,140 @@
             </tr>
 
             <tr>
-              <td>Conversion Rate</td>
-              <td>Not estimated</td>
+              <td>Estimated Display Ad Conversion Rate</td>
+              <td>0.58%</td>
+            </tr>
+
+            <tr>
+              <td>Expected Monthly Purchases</td>
+              <td>Approximately 0.35 expected purchases</td>
+            </tr>
+
+            <tr>
+              <td>Assumed Average Order Value</td>
+              <td>$15.00</td>
+            </tr>
+
+            <tr>
+              <td>Expected Monthly Gross Revenue</td>
+              <td><strong>Approximately $5.22</strong></td>
             </tr>
           </tbody>
         </table>
+      </div>
+
+      <!-- Industry Benchmarks -->
+      <div class="benchmark-box">
+
+        <h3>Industry Conversion Rate Benchmarks</h3>
+
+        <p>
+          Conversion rates vary by industry and advertising channel.
+          We reviewed industry statistics to choose a reasonable estimate
+          for Morning Bell's display advertising campaign.
+        </p>
+
+        <ul>
+          <li>
+            <strong>Display advertising:</strong> A study of 117 European
+            brands reported an average display ad conversion rate of
+            approximately 0.58%.
+          </li>
+
+          <li>
+            <strong>Restaurants & Food:</strong> LocaliQ's 2026 Google Ads
+            search benchmark reported an average conversion rate of 8.05%.
+          </li>
+
+          <li>
+            <strong>Shopping, Collectibles & Gifts:</strong> LocaliQ's
+            2026 Google Ads search benchmark reported an average
+            conversion rate of 4.01%.
+          </li>
+
+          <li>
+            <strong>Arts & Entertainment:</strong> LocaliQ's 2026 Google
+            Ads search benchmark reported an average conversion rate
+            of 5.91%.
+          </li>
+        </ul>
+
+        <p>
+          Because Morning Bell's campaign uses display advertisements
+          rather than search ads, we selected the 0.58% display
+          advertising benchmark for our revenue projection. The
+          search benchmarks are included for industry comparison
+          but were not used in the calculation.
+        </p>
+
+      </div>
+
+      <!-- Revenue Calculation -->
+      <div class="calculation-box">
+
+        <h3>Expected Monthly Revenue Calculation</h3>
+
+        <p>
+          <strong>Step 1: Estimate purchases</strong>
+        </p>
+
+        <p>
+          60 estimated clicks × 0.58% conversion rate =
+          0.348 expected purchases.
+        </p>
+
+        <p>
+          <strong>Step 2: Estimate revenue</strong>
+        </p>
+
+        <p>
+          0.348 expected purchases × $15 assumed average order value =
+          $5.22.
+        </p>
+
+        <p class="revenue-result">
+          Projected Monthly Revenue: $5.22
+        </p>
+
+        <p>
+          This is an estimated gross revenue figure before advertising
+          costs and other business expenses. The $15 average order value
+          is a planning assumption, not a verified Morning Bell sales
+          figure. Actual revenue would depend on customer purchases,
+          order sizes, and campaign performance.
+        </p>
 
       </div>
 
       <p class="estimate-note">
-        These figures are planning estimates based on general advertising
-        benchmarks, not actual campaign results. Actual performance may
-        vary depending on audience, placement, and campaign timing.
+        All figures are projections, not actual campaign results.
+        The conversion estimate is based on an industry display
+        advertising benchmark. Actual results may vary depending on
+        audience, placement, website experience, and campaign timing.
+        Expected purchases can be fractional because this is a
+        statistical projection rather than a guaranteed number of sales.
       </p>
+
+      <div class="source-links">
+        <strong>Sources:</strong>
+        <p>
+          Shopify, "Ecommerce Conversion Rate Statistics: Benchmarks
+          and Tips" (2026):
+          <a href="https://www.shopify.com/blog/conversion-rate-statistics"
+             target="_blank" rel="noopener noreferrer">
+            View source
+          </a>
+        </p>
+
+        <p>
+          WordStream / LocaliQ, "Conversion Rate Benchmarks for Your
+          Industry" (2026):
+          <a href="https://www.wordstream.com/blog/conversion-rate-benchmarks"
+             target="_blank" rel="noopener noreferrer">
+            View source
+          </a>
+        </p>
+      </div>
 
     </section>
 
