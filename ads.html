@@ -32,6 +32,7 @@
       line-height: 1.65;
     }
 
+    /* Navigation */
     header {
       background: var(--brown);
       color: #fff8ef;
@@ -59,13 +60,17 @@
       text-decoration: none;
       font-size: 0.92rem;
       font-weight: 700;
+      padding-bottom: 4px;
+      border-bottom: 2px solid transparent;
     }
 
     nav a:hover,
     nav a[aria-current="page"] {
       color: #e9c9a5;
+      border-bottom-color: #e9c9a5;
     }
 
+    /* Hero */
     .hero {
       background: var(--tan);
       text-align: center;
@@ -95,6 +100,7 @@
       font-size: 1.05rem;
     }
 
+    /* Main content */
     main {
       max-width: 1150px;
       margin: auto;
@@ -122,6 +128,7 @@
       line-height: 1.2;
     }
 
+    /* Campaign overview */
     .overview {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -129,23 +136,6 @@
       align-items: center;
       padding-bottom: 35px;
       border-bottom: 1px solid var(--border);
-    }
-
-    .message-box {
-      background: var(--tan);
-      padding: 30px;
-      text-align: center;
-      border: 2px solid var(--brown);
-    }
-
-    .message-box h3 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.8rem;
-      margin: 0 0 8px;
-    }
-
-    .message-box p {
-      margin: 0;
     }
 
     .audience-box {
@@ -161,33 +151,35 @@
       font-size: 1.4rem;
     }
 
+    /* Ad gallery */
     .ad-intro {
       text-align: center;
       max-width: 700px;
-      margin: 0 auto 25px;
+      margin: 0 auto 30px;
     }
 
     .ad-gallery {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 28px;
+      gap: 30px;
+      align-items: start;
     }
 
     .ad-card {
       background: var(--cream-light);
       border: 2px solid var(--border);
-      padding: 18px;
+      padding: 20px;
       box-shadow: 4px 4px 0 rgba(75, 48, 37, 0.08);
       text-align: center;
     }
 
+    /* Preserve each original ad's proportions and dimensions */
     .ad-card img {
       display: block;
-      width: 100%;
-      height: 300px;
-      object-fit: contain;
-      background: #f3e8db;
-      margin-bottom: 16px;
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto 18px;
     }
 
     .ad-card h3 {
@@ -202,15 +194,12 @@
       font-size: 0.93rem;
     }
 
+    /* Campaign message */
     .hook-section {
       background: var(--tan);
       padding: 32px;
       border: 2px solid var(--brown);
       text-align: center;
-    }
-
-    .hook-section h2 {
-      margin-bottom: 12px;
     }
 
     .hook {
@@ -234,6 +223,7 @@
       font-family: Georgia, "Times New Roman", serif;
     }
 
+    /* Financial estimates */
     .financial-heading {
       text-align: center;
       margin-bottom: 22px;
@@ -281,6 +271,7 @@
       margin-top: 12px;
     }
 
+    /* Closing section */
     .closing {
       background: var(--tan);
       border: 2px solid var(--brown);
@@ -301,6 +292,7 @@
       text-decoration: none;
       font-weight: bold;
       border: 2px solid var(--brown-light);
+      transition: 0.2s;
     }
 
     .cta-button:hover {
@@ -308,6 +300,7 @@
       color: var(--brown);
     }
 
+    /* Footer */
     footer {
       background: var(--brown);
       color: #fff8ef;
@@ -320,6 +313,7 @@
       margin: 0;
     }
 
+    /* Mobile layout */
     @media (max-width: 700px) {
       header {
         justify-content: center;
@@ -328,6 +322,7 @@
 
       nav {
         justify-content: center;
+        gap: 14px;
       }
 
       main {
@@ -342,8 +337,12 @@
         grid-template-columns: 1fr;
       }
 
-      .ad-card img {
-        height: 250px;
+      .ad-card {
+        padding: 15px;
+      }
+
+      .hook-section {
+        padding: 25px 18px;
       }
     }
   </style>
@@ -351,6 +350,7 @@
 
 <body>
 
+  <!-- Navigation -->
   <header>
     <div class="brand">Morning Bell Coffee Roasters</div>
 
@@ -363,6 +363,7 @@
     </nav>
   </header>
 
+  <!-- Hero -->
   <section class="hero">
     <p class="eyebrow">Digital Advertising Campaign</p>
     <h1>Fresh Coffee.<br>Better Mornings.</h1>
@@ -374,7 +375,7 @@
 
   <main>
 
-    <!-- Campaign Overview -->
+    <!-- 01: Campaign Overview -->
     <section class="overview">
 
       <div>
@@ -407,26 +408,35 @@
         <p class="section-kicker">Who We Want to Reach</p>
         <h3>Target Audience</h3>
 
-        <p><strong>Primary audience:</strong> College students and young
-        adults in the Ames area.</p>
+        <p>
+          <strong>Primary audience:</strong> College students and young
+          adults in the Ames area.
+        </p>
 
-        <p><strong>Interests:</strong> Coffee, local cafes, studying,
-        specialty coffee, and supporting local businesses.</p>
+        <p>
+          <strong>Interests:</strong> Coffee, local cafes, studying,
+          specialty coffee, and supporting local businesses.
+        </p>
 
-        <p><strong>Location:</strong> Ames, Iowa, and the surrounding area.</p>
+        <p>
+          <strong>Location:</strong> Ames, Iowa, and the surrounding area.
+        </p>
 
-        <p><strong>Campaign goal:</strong> Introduce more potential
-        customers to Morning Bell and encourage website visits.</p>
+        <p>
+          <strong>Campaign goal:</strong> Introduce more potential
+          customers to Morning Bell and encourage website visits.
+        </p>
       </div>
 
     </section>
 
-    <!-- Display Ad Gallery -->
+    <!-- 02: Display Ad Creatives -->
     <section>
 
       <div class="ad-intro">
         <p class="section-kicker">02 / The Creative</p>
         <h2>Our Display Ads</h2>
+
         <p>
           Four display ad designs were created to introduce Morning Bell
           Coffee Roasters and promote its coffee offerings. Each creative
@@ -436,46 +446,62 @@
 
       <div class="ad-gallery">
 
+        <!-- Leaderboard Banner -->
         <div class="ad-card">
           <img
-            src="FRESH%20ROASTE.png"
+            src="FRESH%20ROASTE%20(1).png"
             alt="Morning Bell Coffee leaderboard display advertisement">
+
           <h3>Leaderboard Banner</h3>
-          <p>A wide banner format designed to introduce the brand and
-          attract attention.</p>
+          <p>
+            A wide banner format designed to introduce the brand and
+            attract attention.
+          </p>
         </div>
 
+        <!-- Wide Skyscraper -->
         <div class="ad-card">
           <img
-            src="Fresh%20Roasted.png"
+            src="Fresh%20Roasted%20(1).png"
             alt="Morning Bell Coffee wide skyscraper advertisement">
+
           <h3>Wide Skyscraper</h3>
-          <p>A vertical format designed to keep the brand visible
-          alongside website content.</p>
+          <p>
+            A vertical format designed to keep the brand visible
+            alongside website content.
+          </p>
         </div>
 
+        <!-- Medium Rectangle -->
         <div class="ad-card">
           <img
-            src="Premium%20coffee.png"
+            src="Premium%20coffee%20(1).png"
             alt="Morning Bell Coffee medium rectangle advertisement">
+
           <h3>Medium Rectangle</h3>
-          <p>A compact ad format designed to highlight the coffee
-          and encourage further exploration.</p>
+          <p>
+            A compact ad format designed to highlight the coffee
+            and encourage further exploration.
+          </p>
         </div>
 
+        <!-- Half-Page Ad -->
         <div class="ad-card">
           <img
-            src="fRESH.png"
+            src="fRESH%20(1).png"
             alt="Morning Bell Coffee half-page advertisement">
+
           <h3>Half-Page Ad</h3>
-          <p>A larger format that gives the brand and its message
-          more space to stand out.</p>
+          <p>
+            A larger format that gives the brand and its message
+            more space to stand out.
+          </p>
         </div>
 
       </div>
     </section>
 
-    <!-- Hook and Ad Copy -->
+    <!-- 03: Hook and Ad Copy -->
     <section class="hook-section">
 
       <p class="section-kicker">03 / Campaign Messaging</p>
@@ -489,7 +515,9 @@
       <div class="hook">"Fresh Coffee. Better Mornings."</div>
 
       <div class="copy-box">
+
         <h3>Campaign Message</h3>
+
         <p>
           Discover Morning Bell Coffee Roasters, a local coffee brand
           offering a fresh way to start your day. Explore the coffee,
@@ -497,19 +525,23 @@
         </p>
 
         <h3>Call to Action</h3>
-        <p><strong>Explore Our Coffee</strong> — encouraging viewers
-        to visit the website and learn more about Morning Bell's offerings.
+
+        <p>
+          <strong>Explore Our Coffee</strong> — encouraging viewers
+          to visit the website and learn more about Morning Bell's offerings.
         </p>
+
       </div>
 
     </section>
 
-    <!-- Financial Estimates -->
+    <!-- 04: Financial Estimates -->
     <section>
 
       <div class="financial-heading">
         <p class="section-kicker">04 / Campaign Planning</p>
         <h2>Financial Estimates</h2>
+
         <p>
           A projected look at the potential reach and cost of a
           one-month digital advertising campaign.
@@ -517,6 +549,7 @@
       </div>
 
       <div class="table-wrapper">
+
         <table>
           <thead>
             <tr>
@@ -530,32 +563,39 @@
               <td>Advertising Budget</td>
               <td>$250 for one month</td>
             </tr>
+
             <tr>
               <td>Estimated Impressions</td>
               <td>Approximately 49,800</td>
             </tr>
+
             <tr>
               <td>Estimated Click-Through Rate (CTR)</td>
               <td>0.12%</td>
             </tr>
+
             <tr>
               <td>Estimated Clicks</td>
               <td>Approximately 60</td>
             </tr>
+
             <tr>
               <td>Estimated Cost Per Click (CPC)</td>
               <td>$4.18</td>
             </tr>
+
             <tr>
               <td>Estimated Cost Per Thousand Impressions (CPM)</td>
               <td>Approximately $5.02</td>
             </tr>
+
             <tr>
               <td>Conversion Rate</td>
               <td>Not estimated</td>
             </tr>
           </tbody>
         </table>
+
       </div>
 
       <p class="estimate-note">
@@ -566,9 +606,11 @@
 
     </section>
 
-    <!-- Closing CTA -->
+    <!-- Closing Call to Action -->
     <section class="closing">
+
       <p class="section-kicker">Your Next Great Cup</p>
+
       <h2>Start Your Morning with Morning Bell</h2>
 
       <p>
@@ -576,11 +618,15 @@
         favorite cup.
       </p>
 
-      <a class="cta-button" href="landing.html">Explore Our Coffee</a>
+      <a class="cta-button" href="landing.html">
+        Explore Our Coffee
+      </a>
+
     </section>
 
   </main>
 
+  <!-- Footer -->
   <footer>
     <p>&copy; 2026 Morning Bell Coffee Roasters. All rights reserved.</p>
   </footer>
