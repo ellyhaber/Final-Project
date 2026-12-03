@@ -57,9 +57,11 @@
     .hero {
       text-align: center;
       padding: 85px 20px;
-      background: linear-gradient(rgba(54, 38, 28, 0.65),
-                  rgba(54, 38, 28, 0.65)),
-                  url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85");
+      background: linear-gradient(
+        rgba(54, 38, 28, 0.65),
+        rgba(54, 38, 28, 0.65)
+      ),
+      url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85");
       background-size: cover;
       background-position: center;
       color: white;
@@ -120,20 +122,6 @@
       background-color: #e9dfd2;
       margin-bottom: 15px;
       border: 4px solid #e9dfd2;
-    }
-
-    .photo-placeholder {
-      width: 145px;
-      height: 145px;
-      border-radius: 50%;
-      background-color: #e9dfd2;
-      color: #806b59;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 15px;
-      font-size: 13px;
-      padding: 10px;
     }
 
     .team-card h3 {
@@ -232,6 +220,7 @@
   <!-- TEAM INTRODUCTION -->
   <section>
     <h2 class="section-title">Meet Our Team</h2>
+
     <p class="section-intro">
       Meet the team behind our digital marketing strategy and campaign
       development for Morning Bell Coffee Roasters.
@@ -239,7 +228,7 @@
 
     <div class="team-grid">
 
-      <!-- TEAM MEMBER 1: JADE -->
+      <!-- JADE -->
       <div class="team-card">
         <img
           src="Jade.jpg"
@@ -250,30 +239,46 @@
         <p>Creative Design & Website Content</p>
       </div>
 
-      <!-- TEAM MEMBER 2: ELLY -->
+      <!-- ELLY -->
       <div class="team-card">
-        <div class="photo-placeholder">Add Elly's Photo</div>
+        <img
+          src="Elly.jpeg"
+          alt="Elly Haber"
+          class="team-photo"
+        >
         <h3>Elly Haber</h3>
         <p>Website Design & Development</p>
       </div>
 
-      <!-- TEAM MEMBER 3: MAX -->
+      <!-- MAX -->
       <div class="team-card">
-        <div class="photo-placeholder">Add Max's Photo</div>
+        <img
+          src="max.png"
+          alt="Max Anderson"
+          class="team-photo"
+        >
         <h3>Max Anderson</h3>
         <p>Marketing Research</p>
       </div>
 
-      <!-- TEAM MEMBER 4: JACKSON -->
+      <!-- JACKSON -->
       <div class="team-card">
-        <div class="photo-placeholder">Add Jackson's Photo</div>
+        <img
+          src="Jackson Webb.jpg"
+          alt="Jackson Webb"
+          class="team-photo"
+        >
         <h3>Jackson Webb</h3>
         <p>Marketing Research</p>
       </div>
 
-      <!-- TEAM MEMBER 5: BRYTON -->
+      <!-- BRYTON -->
       <div class="team-card">
-        <div class="photo-placeholder">Add Bryton's Photo</div>
+        <img
+          src="BrytonBergren.png"
+          alt="Bryton Bergren"
+          class="team-photo"
+        >
         <h3>Bryton Bergren</h3>
         <p>Marketing Research</p>
       </div>
@@ -284,6 +289,7 @@
   <!-- EXECUTIVE SUMMARY -->
   <section class="summary-section">
     <h2 class="section-title">Executive Summary</h2>
+
     <p class="section-intro">
       An overview of our semester-long marketing project,
       findings, strategies, and recommendations.
