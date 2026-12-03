@@ -98,6 +98,8 @@
       color: #76665a;
     }
 
+    /* TEAM SECTION */
+
     .team-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
@@ -135,6 +137,8 @@
       font-size: 14px;
     }
 
+    /* EXECUTIVE SUMMARY AND PROJECT LINKS */
+
     .summary-section {
       background-color: #eee5d9;
     }
@@ -160,8 +164,9 @@
     /* PROJECT LINKS */
 
     .project-links {
-      background-color: #f8f4ed;
       text-align: center;
+      padding-top: 45px;
+      padding-bottom: 5px;
     }
 
     .link-grid {
@@ -191,6 +196,8 @@
       box-shadow: 0 6px 15px rgba(67, 48, 35, 0.15);
     }
 
+    /* FOOTER */
+
     footer {
       background-color: #49362c;
       color: #fffaf2;
@@ -198,6 +205,8 @@
       padding: 25px 15px;
       font-size: 14px;
     }
+
+    /* MOBILE RESPONSIVENESS */
 
     @media (max-width: 650px) {
       header {
@@ -220,6 +229,11 @@
 
       .summary-box {
         padding: 25px;
+      }
+
+      .project-links {
+        padding-top: 35px;
+        padding-bottom: 0;
       }
 
       .link-grid {
@@ -304,8 +318,9 @@
     </div>
   </section>
 
-  <!-- EXECUTIVE SUMMARY -->
+  <!-- EXECUTIVE SUMMARY AND PROJECT LINKS -->
   <section class="summary-section">
+
     <h2 class="section-title">Executive Summary</h2>
 
     <p class="section-intro">
@@ -362,39 +377,42 @@
       </p>
 
     </div>
-  </section>
 
-  <!-- PROJECT LINKS -->
-  <section class="project-links">
-    <h2 class="section-title">Explore Our Project</h2>
+    <!-- PROJECT LINKS -->
+    <div class="project-links">
 
-    <p class="section-intro">
-      Explore the different parts of our digital marketing campaign.
-    </p>
+      <h2 class="section-title">Explore Our Project</h2>
 
-    <div class="link-grid">
+      <p class="section-intro">
+        Explore the different parts of our digital marketing campaign.
+      </p>
 
-      <a href="https://ellyhaber.github.io/Final-Project/audit.html"
-         class="project-link">
-        Website Audit →
-      </a>
+      <div class="link-grid">
 
-      <a href="https://ellyhaber.github.io/Final-Project/ads.html"
-         class="project-link">
-        Display Ads →
-      </a>
+        <a href="https://ellyhaber.github.io/Final-Project/audit.html"
+           class="project-link">
+          Website Audit →
+        </a>
 
-      <a href="https://ellyhaber.github.io/Final-Project/landing.html"
-         class="project-link">
-        Campaign Landing Page →
-      </a>
+        <a href="https://ellyhaber.github.io/Final-Project/ads.html"
+           class="project-link">
+          Display Ads →
+        </a>
 
-      <a href="https://ellyhaber.github.io/Final-Project/email.html"
-         class="project-link">
-        Email Marketing →
-      </a>
+        <a href="https://ellyhaber.github.io/Final-Project/landing.html"
+           class="project-link">
+          Campaign Landing Page →
+        </a>
+
+        <a href="https://ellyhaber.github.io/Final-Project/email.html"
+           class="project-link">
+          Email Marketing →
+        </a>
+
+      </div>
 
     </div>
+
   </section>
 
   <!-- FOOTER -->
