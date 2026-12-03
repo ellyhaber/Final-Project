@@ -1,0 +1,541 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Coffee. Better Mornings. | Morning Bell Coffee Roasters</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f8f1e7;
+      color: #482514;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #fffaf3;
+      padding: 12px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 10;
+    }
+
+    .logo img {
+      width: 95px;
+      height: 95px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .logo a {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #482514;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #a66b42;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      min-height: 600px;
+      padding: 80px 8%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+      position: relative;
+      overflow: hidden;
+      background-color: #f8f1e7;
+    }
+
+    .hero-text {
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 3px;
+      font-weight: bold;
+      color: #a66b42;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(46px, 5.5vw, 72px);
+      line-height: 1.08;
+      color: #482514;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      max-width: 470px;
+      color: #765744;
+      margin-bottom: 32px;
+    }
+
+    .hero-button,
+    .details-button {
+      display: inline-block;
+      background-color: #482514;
+      color: #fffaf3;
+      text-decoration: none;
+      padding: 15px 28px;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .hero-button:hover,
+    .details-button:hover {
+      background-color: #a66b42;
+    }
+
+    /* HERO VIDEO */
+    .hero-media {
+      position: relative;
+      z-index: 2;
+    }
+
+    .product-image {
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+      display: block;
+      border-radius: 4px;
+    }
+
+    /* FALLING COFFEE BEANS */
+    .coffee-beans {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .bean {
+      position: absolute;
+      top: -50px;
+      width: 13px;
+      height: 21px;
+      background: #8b5636;
+      border-radius: 55% 45% 55% 45%;
+      opacity: 0.5;
+      transform: rotate(35deg);
+      animation: bean-fall linear infinite;
+    }
+
+    .bean::after {
+      content: "";
+      position: absolute;
+      width: 3px;
+      height: 15px;
+      background: #d2a17d;
+      border-radius: 50%;
+      top: 3px;
+      left: 5px;
+      transform: rotate(15deg);
+    }
+
+    @keyframes bean-fall {
+      0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 0;
+      }
+
+      10% {
+        opacity: 0.5;
+      }
+
+      90% {
+        opacity: 0.5;
+      }
+
+      100% {
+        transform: translateY(700px) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* CAMPAIGN MESSAGE */
+    .campaign {
+      background-color: #482514;
+      padding: 85px 10%;
+      text-align: center;
+    }
+
+    .section-label {
+      font-size: 12px;
+      letter-spacing: 3px;
+      font-weight: bold;
+      color: #a66b42;
+      margin-bottom: 15px;
+    }
+
+    .campaign .section-label {
+      color: #d2a17d;
+    }
+
+    .campaign h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(34px, 4vw, 48px);
+      color: #fffaf3;
+      margin-bottom: 22px;
+    }
+
+    .campaign p {
+      max-width: 750px;
+      margin: 0 auto;
+      color: #ead8c5;
+      font-size: 16px;
+      line-height: 1.9;
+    }
+
+    /* COFFEE OFFERINGS */
+    .offerings {
+      padding: 90px 8%;
+      text-align: center;
+      background-color: #f1e4d3;
+    }
+
+    .offerings h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(35px, 4vw, 48px);
+      color: #482514;
+      margin-bottom: 18px;
+    }
+
+    .offerings-intro {
+      max-width: 650px;
+      margin: 0 auto 45px;
+      color: #765744;
+      font-size: 16px;
+    }
+
+    .offering-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      max-width: 1050px;
+      margin: 0 auto 40px;
+    }
+
+    .offering-card {
+      background-color: #fffaf3;
+      padding: 35px 25px;
+      border-radius: 4px;
+      border-bottom: 4px solid #a66b42;
+    }
+
+    .offering-card h3 {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      color: #482514;
+      margin-bottom: 12px;
+    }
+
+    .offering-card p {
+      color: #765744;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* ABOUT / VISIT SECTION */
+    .visit {
+      padding: 90px 10%;
+      text-align: center;
+      background-color: #fffaf3;
+    }
+
+    .visit h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(35px, 4vw, 48px);
+      color: #482514;
+      margin-bottom: 20px;
+    }
+
+    .visit p {
+      max-width: 700px;
+      margin: 0 auto 30px;
+      color: #765744;
+      font-size: 16px;
+      line-height: 1.9;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #482514;
+      color: #fffaf3;
+      text-align: center;
+      padding: 28px 15px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+    }
+
+    /* MOBILE RESPONSIVE */
+    @media (max-width: 800px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        gap: 15px;
+        justify-content: center;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 35px;
+      }
+
+      .hero h1 {
+        font-size: 54px;
+      }
+
+      .product-image {
+        height: 350px;
+      }
+
+      .offering-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .campaign,
+      .offerings,
+      .visit {
+        padding: 70px 7%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .logo img {
+        width: 85px;
+        height: 85px;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      nav a {
+        font-size: 10px;
+      }
+
+      .hero h1 {
+        font-size: 44px;
+      }
+
+      .product-image {
+        height: 280px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .bean {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <a href="index.html">
+        <img src="81553fbe-f593-4e25-b75f-9fea658851b2.png"
+             alt="Morning Bell Coffee Roasters logo">
+      </a>
+    </div>
+
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="audit.html">WEBSITE AUDIT</a>
+      <a href="ads.html">OUR ADS</a>
+      <a href="landing.html">LANDING PAGE</a>
+      <a href="email.html">EMAIL</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+
+    <div class="coffee-beans" id="coffeeBeans"></div>
+
+    <div class="hero-text">
+      <div class="eyebrow">FRESH ROASTED. MADE FOR YOUR MORNING.</div>
+
+      <h1>
+        Fresh Coffee.<br>
+        Better<br>
+        Mornings.
+      </h1>
+
+      <p>
+        Start your day with something special. Discover freshly roasted coffee,
+        handcrafted drinks, house-made syrups, and locally sourced teas and
+        treats at Morning Bell Coffee Roasters in downtown Ames.
+      </p>
+
+      <a href="#offerings" class="hero-button">EXPLORE OUR COFFEE</a>
+    </div>
+
+    <div class="hero-media">
+      <video
+        class="product-image"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="morning-bell-video.mp4" type="video/mp4">
+        Your browser does not support the video.
+      </video>
+    </div>
+
+  </section>
+
+  <!-- CAMPAIGN MESSAGE -->
+  <section class="campaign">
+    <div class="section-label">YOUR NEW FAVORITE COFFEE SPOT</div>
+
+    <h2>More Than Just Your Morning Cup.</h2>
+
+    <p>
+      Great coffee can make an ordinary day feel a little more special.
+      Morning Bell Coffee Roasters brings people together through thoughtfully
+      sourced coffee, handcrafted drinks, and locally made favorites.
+      Whether you are grabbing coffee before class, meeting up with friends,
+      or taking a break from your day, there is always a reason to sip local.
+    </p>
+  </section>
+
+  <!-- COFFEE OFFERINGS -->
+  <section class="offerings" id="offerings">
+    <div class="section-label">FIND YOUR NEW FAVORITE</div>
+
+    <h2>Something for Every Coffee Lover.</h2>
+
+    <p class="offerings-intro">
+      From freshly roasted beans to handcrafted drinks and local favorites,
+      discover what makes Morning Bell a special part of the Ames community.
+    </p>
+
+    <div class="offering-grid">
+
+      <div class="offering-card">
+        <h3>Freshly Roasted Coffee</h3>
+        <p>
+          Enjoy thoughtfully sourced coffee roasted to bring out rich,
+          delicious flavor in every cup.
+        </p>
+      </div>
+
+      <div class="offering-card">
+        <h3>Handcrafted Drinks</h3>
+        <p>
+          Find your next favorite with handcrafted drinks and house-made
+          syrups made to brighten your day.
+        </p>
+      </div>
+
+      <div class="offering-card">
+        <h3>Local Favorites</h3>
+        <p>
+          Explore locally sourced teas and treats while supporting the
+          small businesses and makers that make the community special.
+        </p>
+      </div>
+
+    </div>
+
+    <a href="#visit" class="details-button">DISCOVER MORNING BELL</a>
+  </section>
+
+  <!-- VISIT SECTION -->
+  <section class="visit" id="visit">
+    <div class="section-label">YOUR NEXT FAVORITE SPOT</div>
+
+    <h2>Make It a Morning Bell Morning.</h2>
+
+    <p>
+      Located in downtown Ames, Morning Bell Coffee Roasters is a place to
+      enjoy good coffee, connect with others, and support local favorites.
+      Make Morning Bell part of your routine and find a little something
+      special in every visit.
+    </p>
+
+    <a href="index.html" class="details-button">LEARN MORE ABOUT US</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 MORNING BELL COFFEE ROASTERS. FRESH ROASTED. MADE FOR YOUR MORNING.
+  </footer>
+
+  <!-- COFFEE BEAN ANIMATION -->
+  <script>
+    const coffeeBeans = document.getElementById("coffeeBeans");
+
+    for (let i = 0; i < 18; i++) {
+      const bean = document.createElement("div");
+
+      bean.classList.add("bean");
+      bean.style.left = Math.random() * 100 + "%";
+      bean.style.animationDuration = (8 + Math.random() * 7) + "s";
+      bean.style.animationDelay = (Math.random() * 10) + "s";
+
+      const size = 10 + Math.random() * 8;
+      bean.style.width = size + "px";
+      bean.style.height = (size * 1.6) + "px";
+
+      coffeeBeans.appendChild(bean);
+    }
+  </script>
+
+</body>
+</html>
