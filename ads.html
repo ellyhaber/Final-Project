@@ -1,0 +1,589 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bell Coffee Roasters | Display Ads</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --brown: #4b3025;
+      --brown-light: #6a4430;
+      --cream: #f8f2e9;
+      --cream-light: #fffaf4;
+      --tan: #ead8c2;
+      --border: #d8c3ad;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--brown);
+      line-height: 1.65;
+    }
+
+    header {
+      background: var(--brown);
+      color: #fff8ef;
+      padding: 17px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff8ef;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+      color: #e9c9a5;
+    }
+
+    .hero {
+      background: var(--tan);
+      text-align: center;
+      padding: 55px 20px;
+      border-bottom: 5px solid var(--brown);
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--brown-light);
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.5rem, 6vw, 4.3rem);
+      line-height: 1.1;
+      margin: 0 0 15px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+    }
+
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 40px 28px;
+    }
+
+    section {
+      margin-bottom: 45px;
+    }
+
+    .section-kicker {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.73rem;
+      font-weight: 800;
+      color: var(--brown-light);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      color: var(--brown);
+      margin: 0 0 15px;
+      line-height: 1.2;
+    }
+
+    .overview {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center;
+      padding-bottom: 35px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .message-box {
+      background: var(--tan);
+      padding: 30px;
+      text-align: center;
+      border: 2px solid var(--brown);
+    }
+
+    .message-box h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.8rem;
+      margin: 0 0 8px;
+    }
+
+    .message-box p {
+      margin: 0;
+    }
+
+    .audience-box {
+      background: var(--cream-light);
+      border: 1px solid var(--border);
+      padding: 25px;
+      border-radius: 4px;
+    }
+
+    .audience-box h3 {
+      margin-top: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.4rem;
+    }
+
+    .ad-intro {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 25px;
+    }
+
+    .ad-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .ad-card {
+      background: var(--cream-light);
+      border: 2px solid var(--border);
+      padding: 18px;
+      box-shadow: 4px 4px 0 rgba(75, 48, 37, 0.08);
+      text-align: center;
+    }
+
+    .ad-card img {
+      display: block;
+      width: 100%;
+      height: 300px;
+      object-fit: contain;
+      background: #f3e8db;
+      margin-bottom: 16px;
+    }
+
+    .ad-card h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.35rem;
+      margin: 0 0 5px;
+    }
+
+    .ad-card p {
+      margin: 0;
+      color: #70594a;
+      font-size: 0.93rem;
+    }
+
+    .hook-section {
+      background: var(--tan);
+      padding: 32px;
+      border: 2px solid var(--brown);
+      text-align: center;
+    }
+
+    .hook-section h2 {
+      margin-bottom: 12px;
+    }
+
+    .hook {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin: 12px 0;
+    }
+
+    .copy-box {
+      max-width: 800px;
+      margin: 25px auto 0;
+      text-align: left;
+      background: var(--cream-light);
+      padding: 22px;
+      border: 1px solid var(--border);
+    }
+
+    .copy-box h3 {
+      margin-top: 0;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .financial-heading {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .financial-heading p {
+      max-width: 650px;
+      margin: auto;
+      color: #70594a;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      border: 2px solid var(--brown);
+      background: var(--cream-light);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    th {
+      background: var(--brown);
+      color: #fff8ef;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f0e4d6;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .estimate-note {
+      font-size: 0.88rem;
+      color: #70594a;
+      margin-top: 12px;
+    }
+
+    .closing {
+      background: var(--tan);
+      border: 2px solid var(--brown);
+      padding: 35px 20px;
+      text-align: center;
+    }
+
+    .closing h2 {
+      margin-bottom: 10px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 24px;
+      background: var(--brown-light);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border: 2px solid var(--brown-light);
+    }
+
+    .cta-button:hover {
+      background: var(--cream-light);
+      color: var(--brown);
+    }
+
+    footer {
+      background: var(--brown);
+      color: #fff8ef;
+      text-align: center;
+      padding: 18px;
+      font-size: 0.9rem;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      main {
+        padding: 28px 18px;
+      }
+
+      .overview {
+        grid-template-columns: 1fr;
+      }
+
+      .ad-gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .ad-card img {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">Morning Bell Coffee Roasters</div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="audit.html">Website Audit</a>
+      <a href="ads.html" aria-current="page">Display Ads</a>
+      <a href="landing.html">Campaign Landing Page</a>
+      <a href="email.html">Email Marketing</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">Digital Advertising Campaign</p>
+    <h1>Fresh Coffee.<br>Better Mornings.</h1>
+    <p>
+      Discover Morning Bell Coffee Roasters, a specialty coffee roaster
+      in downtown Ames, Iowa.
+    </p>
+  </section>
+
+  <main>
+
+    <!-- Campaign Overview -->
+    <section class="overview">
+
+      <div>
+        <p class="section-kicker">01 / The Campaign</p>
+        <h2>Campaign Overview</h2>
+
+        <p>
+          This digital advertising campaign is designed to increase
+          awareness of Morning Bell Coffee Roasters and encourage more
+          people to explore its coffee offerings.
+        </p>
+
+        <p>
+          The campaign focuses on reaching college students and young
+          adults in the Ames area, including people who enjoy coffee,
+          study at local cafes, and are interested in discovering local
+          businesses.
+        </p>
+
+        <p>
+          The ads use coffee-focused visuals and clear messaging to
+          introduce the brand, highlight its products, and encourage
+          visitors to learn more or shop online. Multiple ad formats
+          help reach potential customers in different placements while
+          maintaining a consistent brand identity.
+        </p>
+      </div>
+
+      <div class="audience-box">
+        <p class="section-kicker">Who We Want to Reach</p>
+        <h3>Target Audience</h3>
+
+        <p><strong>Primary audience:</strong> College students and young
+        adults in the Ames area.</p>
+
+        <p><strong>Interests:</strong> Coffee, local cafes, studying,
+        specialty coffee, and supporting local businesses.</p>
+
+        <p><strong>Location:</strong> Ames, Iowa, and the surrounding area.</p>
+
+        <p><strong>Campaign goal:</strong> Introduce more potential
+        customers to Morning Bell and encourage website visits.</p>
+      </div>
+
+    </section>
+
+    <!-- Display Ad Gallery -->
+    <section>
+
+      <div class="ad-intro">
+        <p class="section-kicker">02 / The Creative</p>
+        <h2>Our Display Ads</h2>
+        <p>
+          Four display ad designs were created to introduce Morning Bell
+          Coffee Roasters and promote its coffee offerings. Each creative
+          uses the brand's warm, welcoming style and coffee-focused visuals.
+        </p>
+      </div>
+
+      <div class="ad-gallery">
+
+        <div class="ad-card">
+          <img
+            src="FRESH%20ROASTE.png"
+            alt="Morning Bell Coffee leaderboard display advertisement">
+          <h3>Leaderboard Banner</h3>
+          <p>A wide banner format designed to introduce the brand and
+          attract attention.</p>
+        </div>
+
+        <div class="ad-card">
+          <img
+            src="Fresh%20Roasted.png"
+            alt="Morning Bell Coffee wide skyscraper advertisement">
+          <h3>Wide Skyscraper</h3>
+          <p>A vertical format designed to keep the brand visible
+          alongside website content.</p>
+        </div>
+
+        <div class="ad-card">
+          <img
+            src="Premium%20coffee.png"
+            alt="Morning Bell Coffee medium rectangle advertisement">
+          <h3>Medium Rectangle</h3>
+          <p>A compact ad format designed to highlight the coffee
+          and encourage further exploration.</p>
+        </div>
+
+        <div class="ad-card">
+          <img
+            src="fRESH.png"
+            alt="Morning Bell Coffee half-page advertisement">
+          <h3>Half-Page Ad</h3>
+          <p>A larger format that gives the brand and its message
+          more space to stand out.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Hook and Ad Copy -->
+    <section class="hook-section">
+
+      <p class="section-kicker">03 / Campaign Messaging</p>
+      <h2>The Hook & Ad Copy</h2>
+
+      <p>
+        The campaign uses a simple, memorable message that connects
+        Morning Bell with the everyday coffee experience.
+      </p>
+
+      <div class="hook">"Fresh Coffee. Better Mornings."</div>
+
+      <div class="copy-box">
+        <h3>Campaign Message</h3>
+        <p>
+          Discover Morning Bell Coffee Roasters, a local coffee brand
+          offering a fresh way to start your day. Explore the coffee,
+          discover the brand, and find your next favorite cup.
+        </p>
+
+        <h3>Call to Action</h3>
+        <p><strong>Explore Our Coffee</strong> — encouraging viewers
+        to visit the website and learn more about Morning Bell's offerings.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- Financial Estimates -->
+    <section>
+
+      <div class="financial-heading">
+        <p class="section-kicker">04 / Campaign Planning</p>
+        <h2>Financial Estimates</h2>
+        <p>
+          A projected look at the potential reach and cost of a
+          one-month digital advertising campaign.
+        </p>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Metric</th>
+              <th>Estimated Result</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Advertising Budget</td>
+              <td>$250 for one month</td>
+            </tr>
+            <tr>
+              <td>Estimated Impressions</td>
+              <td>Approximately 49,800</td>
+            </tr>
+            <tr>
+              <td>Estimated Click-Through Rate (CTR)</td>
+              <td>0.12%</td>
+            </tr>
+            <tr>
+              <td>Estimated Clicks</td>
+              <td>Approximately 60</td>
+            </tr>
+            <tr>
+              <td>Estimated Cost Per Click (CPC)</td>
+              <td>$4.18</td>
+            </tr>
+            <tr>
+              <td>Estimated Cost Per Thousand Impressions (CPM)</td>
+              <td>Approximately $5.02</td>
+            </tr>
+            <tr>
+              <td>Conversion Rate</td>
+              <td>Not estimated</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="estimate-note">
+        These figures are planning estimates based on general advertising
+        benchmarks, not actual campaign results. Actual performance may
+        vary depending on audience, placement, and campaign timing.
+      </p>
+
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="closing">
+      <p class="section-kicker">Your Next Great Cup</p>
+      <h2>Start Your Morning with Morning Bell</h2>
+
+      <p>
+        Explore the coffee, discover the brand, and find your next
+        favorite cup.
+      </p>
+
+      <a class="cta-button" href="landing.html">Explore Our Coffee</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Morning Bell Coffee Roasters. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
