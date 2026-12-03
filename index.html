@@ -157,6 +157,40 @@
       margin-bottom: 0;
     }
 
+    /* PROJECT LINKS */
+
+    .project-links {
+      background-color: #f8f4ed;
+      text-align: center;
+    }
+
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      max-width: 950px;
+      margin: 30px auto 0;
+    }
+
+    .project-link {
+      display: block;
+      background-color: #49362c;
+      color: #fffaf2;
+      text-decoration: none;
+      padding: 20px;
+      border-radius: 10px;
+      font-family: Georgia, serif;
+      font-size: 17px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(67, 48, 35, 0.10);
+    }
+
+    .project-link:hover {
+      background-color: #765744;
+      transform: translateY(-4px);
+      box-shadow: 0 6px 15px rgba(67, 48, 35, 0.15);
+    }
+
     footer {
       background-color: #49362c;
       color: #fffaf2;
@@ -186,6 +220,10 @@
 
       .summary-box {
         padding: 25px;
+      }
+
+      .link-grid {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -230,55 +268,35 @@
 
       <!-- JADE -->
       <div class="team-card">
-        <img
-          src="Jade.jpg"
-          alt="Jade Mueller"
-          class="team-photo"
-        >
+        <img src="Jade.jpg" alt="Jade Mueller" class="team-photo">
         <h3>Jade Mueller</h3>
         <p>Creative Design & Website Content</p>
       </div>
 
       <!-- ELLY -->
       <div class="team-card">
-        <img
-          src="Elly.jpeg"
-          alt="Elly Haber"
-          class="team-photo"
-        >
+        <img src="Elly.jpeg" alt="Elly Haber" class="team-photo">
         <h3>Elly Haber</h3>
         <p>Website Design & Development</p>
       </div>
 
       <!-- MAX -->
       <div class="team-card">
-        <img
-          src="max.png"
-          alt="Max Anderson"
-          class="team-photo"
-        >
+        <img src="max.png" alt="Max Anderson" class="team-photo">
         <h3>Max Anderson</h3>
         <p>Marketing Research</p>
       </div>
 
       <!-- JACKSON -->
       <div class="team-card">
-        <img
-          src="Jackson Webb.jpg"
-          alt="Jackson Webb"
-          class="team-photo"
-        >
+        <img src="Jackson Webb.jpg" alt="Jackson Webb" class="team-photo">
         <h3>Jackson Webb</h3>
         <p>Marketing Research</p>
       </div>
 
       <!-- BRYTON -->
       <div class="team-card">
-        <img
-          src="BrytonBergren.png"
-          alt="Bryton Bergren"
-          class="team-photo"
-        >
+        <img src="BrytonBergren.png" alt="Bryton Bergren" class="team-photo">
         <h3>Bryton Bergren</h3>
         <p>Marketing Research</p>
       </div>
@@ -342,6 +360,39 @@
         new customers, and encourage more people to visit or order from
         the business.
       </p>
+
+    </div>
+  </section>
+
+  <!-- PROJECT LINKS -->
+  <section class="project-links">
+    <h2 class="section-title">Explore Our Project</h2>
+
+    <p class="section-intro">
+      Explore the different parts of our digital marketing campaign.
+    </p>
+
+    <div class="link-grid">
+
+      <a href="https://ellyhaber.github.io/Final-Project/audit.html"
+         class="project-link">
+        Website Audit →
+      </a>
+
+      <a href="https://ellyhaber.github.io/Final-Project/ads.html"
+         class="project-link">
+        Display Ads →
+      </a>
+
+      <a href="https://ellyhaber.github.io/Final-Project/landing.html"
+         class="project-link">
+        Campaign Landing Page →
+      </a>
+
+      <a href="https://ellyhaber.github.io/Final-Project/email.html"
+         class="project-link">
+        Email Marketing →
+      </a>
 
     </div>
   </section>
